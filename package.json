@@ -1,0 +1,34 @@
+{
+  "name": "markdown-dynamic-viewer",
+  "version": "1.0.0",
+  "description": "Dynamic real-time Markdown viewer with live file watching, split editor, mermaid diagrams, and math support",
+  "main": "server.js",
+  "bin": {
+    "md-view": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --watch",
+    "tauri": "tauri",
+    "desktop": "tauri dev",
+    "build:desktop": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  },
+  "keywords": [
+    "markdown",
+    "viewer",
+    "live-reload",
+    "preview",
+    "gfm",
+    "editor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
